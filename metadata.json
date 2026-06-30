@@ -1,0 +1,6 @@
+{
+  "name": "CommunityHero AI",
+  "description": "An AI-powered Civic Intelligence Platform for city administrators, department managers, and field officers to classify, prioritize, and resolve civic reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
